@@ -1,12 +1,12 @@
-# Study Reminder
+# Mini-Me
 
-A simple desktop study reminder app built with Python and Tkinter.
+A simple desktop hydration reminder app built with Python and Tkinter.
 
 ## Features
 
 - Displays an animated character reminder on your desktop
-- Pops up at set intervals to remind you to study
-- "Started studying!" button resets the timer
+- Pops up every 30 minutes to remind you to drink water
+- "Yes, I drank!" button resets the timer
 - "Snooze (5m)" button delays the reminder by 5 minutes
 
 ## Requirements
